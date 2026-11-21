@@ -1,0 +1,14 @@
+# AI-DLQMG lung cancer CT dataset (Roboflow Universe, CC BY 4.0): 6,789 slices, 640x640, YOLO boxes.
+# https://universe.roboflow.com/genova-university-ngc6d/ai-dlqmg (version 1)
+# Paths are relative to this file. The scripts pass its absolute path to Ultralytics.
+
+train: ../datasets/ai-dlqmg/train/images # 5,429 images
+val: ../datasets/ai-dlqmg/valid/images # 680 images (classes B and G only)
+test: ../datasets/ai-dlqmg/test/images # 680 images (classes B, E and G)
+
+# Class letters follow the source collection (Lung-PET-CT-Dx):
+names:
+  0: A # adenocarcinoma
+  1: B # small cell carcinoma
+  2: E # large cell carcinoma
+  3: G # squamous cell carcinoma

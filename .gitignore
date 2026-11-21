@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+
+# Dataset (309 MB): download it from Roboflow, see README
+datasets/
+
+# Training and prediction outputs. The results worth keeping are copied to results/
+runs/
+
+# Downloaded by Ultralytics: the mixed-precision check at the start of training (yolo11n.pt) and the
+# COCO-trained YOLOv11s that the neck and head start from (yolo11s.pt, see train.py)
+/yolo11n.pt
+/yolo11s.pt

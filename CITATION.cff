@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "LungMate: AI-Driven Lung Cancer Diagnosis with Quantitative Cancer Assessment"
+authors:
+  - family-names: Poddar
+    given-names: Harshit
+    affiliation: "School of Electronics Engineering, Vellore Institute of Technology, Vellore, India"
+license: AGPL-3.0
+preferred-citation:
+  type: conference-paper
+  title: "LungMate: AI-Driven Lung Cancer Diagnosis with Quantitative Cancer Assessment"
+  authors:
+    - family-names: Poddar
+      given-names: Harshit
+      affiliation: "School of Electronics Engineering, Vellore Institute of Technology, Vellore, India"
+    - family-names: R
+      given-names: Sivakumar
+      affiliation: "School of Electronics Engineering, Vellore Institute of Technology, Vellore, India"
+  collection-title: "2025 4th International Conference on Sensors and Related Networks (SENNET) - Special Focus on Digital Healthcare"
+  publisher:
+    name: IEEE
+  year: 2025
+  start: 1
+  end: 5
+  doi: 10.1109/SENNET64220.2025.11135937

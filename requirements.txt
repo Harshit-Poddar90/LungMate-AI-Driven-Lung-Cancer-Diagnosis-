@@ -1,0 +1,18 @@
+# Tested with Python 3.11 on Windows 11 with an NVIDIA RTX 4050 Laptop GPU (6 GB, CUDA 11.8).
+# Install PyTorch first with the CUDA build that matches your GPU driver (https://pytorch.org/get-started/locally/):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu118
+# then: pip install -r requirements.txt
+#
+# ultralytics is pinned on purpose: train.py and lungmate/ hook into its internals (model YAML parser,
+# Albumentations wrapper, detection loss, callbacks), which change between releases. It accepts numpy
+# up to 2.1.1.
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.3.81
+timm==1.0.15
+huggingface_hub==0.36.2  # timm 1.0.15 downloads its ImageNet weights with it, and cannot use the 1.x/2.x releases
+albumentations==2.0.4
+opencv-python==4.11.0.86
+numpy==2.1.1
+PyQt5==5.15.11
+PyYAML==6.0.3
